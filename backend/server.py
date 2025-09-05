@@ -188,7 +188,7 @@ async def login(user_data: UserLogin):
 
 @api_router.get("/auth/me")
 async def get_current_user_info(current_user: dict = Depends(get_current_user)):
-    return {k: v for k, v in current_user.items() if k != "password"}
+    return {k: v for k, v in current_user.items() if k not in ["password", "_id"]}
 
 # University endpoints
 @api_router.get("/universities", response_model=List[University])
