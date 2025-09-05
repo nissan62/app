@@ -440,7 +440,7 @@ const Homepage = () => {
           <h2 className="text-lg font-semibold text-gray-900 dark:text-gray-100 mb-3">Quick Access</h2>
           <div className="grid grid-cols-2 gap-4">
             {mainButtons.map((button) => (
-              <Card key={button.path} className="hover:shadow-lg transition-shadow cursor-pointer">
+              <Card key={button.path} className="hover:shadow-lg transition-shadow cursor-pointer" onClick={() => handleButtonClick(button.path)}>
                 <CardContent className="flex items-center space-x-4 p-4">
                   <div className={`p-3 rounded-lg ${button.color}`}>
                     <button.icon className="h-6 w-6 text-white" />
