@@ -294,6 +294,7 @@ const useTheme = () => {
 const NavigationDrawer = ({ isOpen, onClose }) => {
   const { user, logout } = useAuth();
   const { isDark, toggleTheme } = useTheme();
+  const navigate = useNavigate();
 
   const menuItems = [
     { icon: Users, label: 'Communities', path: '/communities' },
