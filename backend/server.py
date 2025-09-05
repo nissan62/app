@@ -177,8 +177,8 @@ async def login(user_data: UserLogin):
     
     token = create_jwt_token(user["username"], user["role"], user.get("university_id"))
     
-    # Remove password from response
-    user_response = {k: v for k, v in user.items() if k != "password"}
+    # Remove password and _id from response
+    user_response = {k: v for k, v in user.items() if k not in ["password", "_id"]}
     
     return LoginResponse(
         token=token,
