@@ -376,6 +376,7 @@ const NavigationDrawer = ({ isOpen, onClose }) => {
 const Homepage = () => {
   const [drawerOpen, setDrawerOpen] = useState(false);
   const { user } = useAuth();
+  const navigate = useNavigate();
 
   const pinnedCourses = [
     'Physics 1', 'Math 1', 'Chemistry 1', 'Biology', 'Bangla'
@@ -391,6 +392,10 @@ const Homepage = () => {
     { icon: BarChart3, label: 'Result', path: '/result', color: 'bg-red-500' },
     { icon: Settings, label: 'Tools', path: '/tools', color: 'bg-gray-500' },
   ];
+
+  const handleButtonClick = (path) => {
+    navigate(path);
+  };
 
   return (
     <div className="min-h-screen bg-gray-50 dark:bg-gray-900">
