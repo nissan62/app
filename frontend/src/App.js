@@ -344,7 +344,7 @@ const NavigationDrawer = ({ isOpen, onClose }) => {
                 key={item.path}
                 className="w-full flex items-center space-x-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors"
                 onClick={() => {
-                  // Navigate to item.path when routing is implemented
+                  navigate(item.path);
                   onClose();
                 }}
               >
